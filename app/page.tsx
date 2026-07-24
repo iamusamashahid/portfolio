@@ -29,25 +29,6 @@ const SKILLS: { group: string; items: string[] }[] = [
   },
 ];
 
-const SERVICES: { title: string; body: string }[] = [
-  {
-    title: "Contract development",
-    body: "Build features, an MVP, or ship a full product in React/Next.js, Angular, or Node/NestJS.",
-  },
-  {
-    title: "Part-time engagements",
-    body: "Join your team for a few focused hours a week as a senior pair of hands.",
-  },
-  {
-    title: "Code review & architecture",
-    body: "A careful review before you ship, or help deciding how to structure something.",
-  },
-  {
-    title: "Mentoring",
-    body: "One-to-one sessions for engineers levelling up on modern full-stack work.",
-  },
-];
-
 const miniProjects = projects.filter((p) => !p.featured);
 
 export default function Home() {
@@ -210,65 +191,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---------- SERVICES ---------- */}
-      <section id="services" className="shell scroll-mt-24 py-16 md:py-24">
-        <SectionHeading index="04 / Freelance" title="Available for select work" />
-        <div className="grid gap-10 md:grid-cols-[1.3fr_1fr]">
-          <Reveal>
-            <div className="space-y-5 text-lg leading-relaxed text-ink-soft pretty">
-              <p>
-                Alongside my full-time role, I take on a small amount of freelance and
-                contract work. If you need a senior pair of hands that can take
-                something from a rough idea to shipped, I&rsquo;d be glad to talk.
-              </p>
-              <p>
-                I work remotely and I&rsquo;m comfortable across US and EU time zones.
-              </p>
-            </div>
-          </Reveal>
-          <Reveal delay={120}>
-            <div className="rounded-xl border border-line bg-paper-2/50 p-6">
-              <div className="flex items-center gap-2.5">
-                <span className="relative flex h-2.5 w-2.5">
-                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
-                  <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-accent" />
-                </span>
-                <span className="mono text-xs uppercase tracking-widest text-accent">
-                  Available for freelance
-                </span>
-              </div>
-              <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-                Part-time and contract work, remote, flexible across time zones.
-              </p>
-              <a
-                href={`mailto:${CONTACT.email}?subject=Freelance%20enquiry`}
-                className="mt-5 inline-block rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-paper transition-transform hover:-translate-y-0.5"
-              >
-                Start a conversation
-              </a>
-            </div>
-          </Reveal>
-        </div>
-
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {SERVICES.map((s, i) => (
-            <Reveal key={s.title} delay={i * 60} className="h-full">
-              <div className="flex h-full flex-col rounded-xl border border-line bg-paper-2/40 p-6">
-                <span className="mono text-xs text-accent">0{i + 1}</span>
-                <h3 className="mt-3 font-display text-xl text-ink">{s.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-ink-soft pretty">
-                  {s.body}
-                </p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-      </section>
-
       {/* ---------- CONTACT ---------- */}
       <section id="contact" className="shell scroll-mt-24 py-20 md:py-28">
         <Reveal>
-          <span className="kicker">05 / Contact</span>
+          <span className="kicker">04 / Contact</span>
           <h2 className="mt-5 max-w-2xl text-4xl leading-tight balance md:text-6xl">
             Have a role or a project in mind?
           </h2>
